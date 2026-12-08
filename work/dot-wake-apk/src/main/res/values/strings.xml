@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Dot 语音唤醒</string>
+    <string name="service_description">识别联想助理画面，在解锁后打开 ChatGPT 的 Dot 通话。可选的局域网平板控制需要单独配对。</string>
+    <style name="AppTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowBackground">#10131F</item>
+        <item name="android:statusBarColor">#10131F</item>
+        <item name="android:navigationBarColor">#10131F</item>
+        <item name="android:colorAccent">#B8C5FF</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

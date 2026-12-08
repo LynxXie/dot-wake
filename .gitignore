@@ -1,0 +1,23 @@
+# Local state, credentials, and generated files
+**/.state/
+**/signing/
+**/toolchain/
+**/build/
+**/__pycache__/
+**/.venv/
+outputs/
+*.apk
+*.aab
+*.pyc
+*.log
+*.pid
+*.jsonl
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+.env
+.env.*
+relay.json
+*pairing*.json
